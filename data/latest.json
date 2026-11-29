@@ -1,17 +1,17 @@
 {
-  "run_at": "2026-11-28T14:53:28.972889+00:00",
+  "run_at": "2026-11-29T14:52:27.542498+00:00",
   "sources": {
     "google_trends": {
       "source": "google_trends",
-      "fetched_at": "2026-11-28T14:53:28.972922+00:00",
+      "fetched_at": "2026-11-29T14:52:27.542541+00:00",
       "status": "ok",
       "data": [
         {
           "geo": "US",
           "keyword": "kids cartoon AI",
-          "latest_value": 6,
+          "latest_value": 0,
           "avg_first_half": 0.0,
-          "avg_second_half": 1.0,
+          "avg_second_half": 2.3,
           "trend_direction": "rising"
         },
         {
@@ -19,15 +19,15 @@
           "keyword": "100000 whys kids",
           "latest_value": 0,
           "avg_first_half": 0.0,
-          "avg_second_half": 1.2,
+          "avg_second_half": 1.3,
           "trend_direction": "rising"
         },
         {
           "geo": "US",
           "keyword": "street smart kids",
-          "latest_value": 8,
-          "avg_first_half": 2.2,
-          "avg_second_half": 3.9,
+          "latest_value": 24,
+          "avg_first_half": 0.0,
+          "avg_second_half": 6.2,
           "trend_direction": "rising"
         },
         {
@@ -35,16 +35,26 @@
           "keyword": "kids education video",
           "latest_value": 0,
           "avg_first_half": 0.0,
-          "avg_second_half": 2.5,
+          "avg_second_half": 2.3,
           "trend_direction": "rising"
         },
         {
           "geo": "US",
           "keyword": "toddler learning video",
           "latest_value": 0,
-          "avg_first_half": 0.8,
-          "avg_second_half": 0.2,
-          "trend_direction": "falling"
+          "avg_first_half": 0.0,
+          "avg_second_half": 0.1,
+          "trend_direction": "rising"
+        },
+        {
+          "geo": "US",
+          "keyword": "100000 whys kids",
+          "rising_related_queries": [
+            {
+              "query": "100000 whys book kids",
+              "value": 130
+            }
+          ]
         },
         {
           "geo": "US",
@@ -52,80 +62,40 @@
           "rising_related_queries": [
             {
               "query": "street smart kids book pdf",
-              "value": 86800
+              "value": 107350
             }
           ]
         },
         {
           "geo": "US",
           "keyword": "bedtime story kids",
-          "latest_value": 38,
-          "avg_first_half": 1.0,
-          "avg_second_half": 7.0,
+          "latest_value": 33,
+          "avg_first_half": 0.9,
+          "avg_second_half": 8.6,
           "trend_direction": "rising"
         },
         {
           "geo": "US",
           "keyword": "kids activity book",
-          "latest_value": 22,
-          "avg_first_half": 0.0,
-          "avg_second_half": 9.7,
+          "latest_value": 23,
+          "avg_first_half": 1.2,
+          "avg_second_half": 10.6,
           "trend_direction": "rising"
         },
         {
           "geo": "US",
           "keyword": "kids coloring book",
-          "latest_value": 57,
-          "avg_first_half": 20.2,
-          "avg_second_half": 39.6,
+          "latest_value": 42,
+          "avg_first_half": 25.6,
+          "avg_second_half": 34.4,
           "trend_direction": "rising"
-        },
-        {
-          "geo": "US",
-          "keyword": "kids activity book",
-          "rising_related_queries": [
-            {
-              "query": "activity books for kids",
-              "value": 90
-            },
-            {
-              "query": "kids activity books",
-              "value": 70
-            }
-          ]
-        },
-        {
-          "geo": "US",
-          "keyword": "kids coloring book",
-          "rising_related_queries": [
-            {
-              "query": "mess free coloring book",
-              "value": 85200
-            },
-            {
-              "query": "watercolor coloring book",
-              "value": 78150
-            },
-            {
-              "query": "minecraft coloring book",
-              "value": 9300
-            },
-            {
-              "query": "harry potter coloring book",
-              "value": 8050
-            },
-            {
-              "query": "mario coloring book",
-              "value": 7050
-            }
-          ]
         },
         {
           "geo": "AU",
           "keyword": "kids cartoon AI",
           "latest_value": 0,
           "avg_first_half": 2.2,
-          "avg_second_half": 0.0,
+          "avg_second_half": 0.1,
           "trend_direction": "falling"
         },
         {
@@ -139,9 +109,9 @@
         {
           "geo": "AU",
           "keyword": "street smart kids",
-          "latest_value": 18,
+          "latest_value": 12,
           "avg_first_half": 0.0,
-          "avg_second_half": 0.7,
+          "avg_second_half": 1.3,
           "trend_direction": "rising"
         },
         {
@@ -165,25 +135,25 @@
           "keyword": "street smart kids",
           "rising_related_queries": [
             {
-              "query": "kids smart watch",
-              "value": 2300150
+              "query": "street smart kids book pdf",
+              "value": 208100
             }
           ]
         },
         {
           "geo": "AU",
           "keyword": "bedtime story kids",
-          "latest_value": 32,
+          "latest_value": 0,
           "avg_first_half": 0.0,
-          "avg_second_half": 9.9,
+          "avg_second_half": 8.8,
           "trend_direction": "rising"
         },
         {
           "geo": "AU",
           "keyword": "kids activity book",
-          "latest_value": 51,
+          "latest_value": 52,
           "avg_first_half": 0.0,
-          "avg_second_half": 17.6,
+          "avg_second_half": 22.8,
           "trend_direction": "rising"
         },
         {
@@ -191,44 +161,20 @@
           "keyword": "kids coloring book",
           "latest_value": 0,
           "avg_first_half": 0.0,
-          "avg_second_half": 0.5,
+          "avg_second_half": 1.3,
           "trend_direction": "rising"
-        },
-        {
-          "geo": "AU",
-          "keyword": "bedtime story kids",
-          "rising_related_queries": [
-            {
-              "query": "bed time story for kids",
-              "value": 350
-            }
-          ]
-        },
-        {
-          "geo": "AU",
-          "keyword": "kids activity book",
-          "rising_related_queries": [
-            {
-              "query": "christmas activity book",
-              "value": 1069050
-            },
-            {
-              "query": "product",
-              "value": 250
-            }
-          ]
         }
       ]
     },
     "tiktok_creative_center": {
       "source": "tiktok_creative_center",
-      "fetched_at": "2026-11-28T14:53:49.049505+00:00",
+      "fetched_at": "2026-11-29T14:52:45.314871+00:00",
       "status": "ok",
       "data": []
     },
     "pinterest_trends": {
       "source": "pinterest_trends",
-      "fetched_at": "2026-11-28T14:53:49.648303+00:00",
+      "fetched_at": "2026-11-29T14:52:46.156505+00:00",
       "status": "error",
       "data": [],
       "partial_errors": [
@@ -262,7 +208,7 @@
     },
     "amazon_movers_shakers": {
       "source": "amazon_movers_shakers",
-      "fetched_at": "2026-11-28T14:53:51.157249+00:00",
+      "fetched_at": "2026-11-29T14:52:47.199243+00:00",
       "status": "error",
       "data": [],
       "partial_errors": [
