@@ -1,42 +1,142 @@
 {
-  "run_at": "2026-12-04T14:10:46.666915+00:00",
+  "run_at": "2026-12-05T15:00:06.864404+00:00",
   "sources": {
     "google_trends": {
       "source": "google_trends",
-      "fetched_at": "2026-12-04T14:10:46.666950+00:00",
+      "fetched_at": "2026-12-05T15:00:06.864438+00:00",
       "status": "ok",
       "data": [
+        {
+          "geo": "US",
+          "keyword": "kids cartoon AI",
+          "latest_value": 0,
+          "avg_first_half": 0.0,
+          "avg_second_half": 2.1,
+          "trend_direction": "rising"
+        },
+        {
+          "geo": "US",
+          "keyword": "100000 whys kids",
+          "latest_value": 0,
+          "avg_first_half": 0.0,
+          "avg_second_half": 1.5,
+          "trend_direction": "rising"
+        },
+        {
+          "geo": "US",
+          "keyword": "street smart kids",
+          "latest_value": 42,
+          "avg_first_half": 0.0,
+          "avg_second_half": 7.5,
+          "trend_direction": "rising"
+        },
+        {
+          "geo": "US",
+          "keyword": "kids education video",
+          "latest_value": 0,
+          "avg_first_half": 2.2,
+          "avg_second_half": 1.8,
+          "trend_direction": "flat"
+        },
+        {
+          "geo": "US",
+          "keyword": "toddler learning video",
+          "latest_value": 0,
+          "avg_first_half": 0.0,
+          "avg_second_half": 0.3,
+          "trend_direction": "rising"
+        },
+        {
+          "geo": "US",
+          "keyword": "street smart kids",
+          "rising_related_queries": [
+            {
+              "query": "street smart kids book",
+              "value": 60
+            }
+          ]
+        },
+        {
+          "geo": "US",
+          "keyword": "bedtime story kids",
+          "latest_value": 44,
+          "avg_first_half": 4.1,
+          "avg_second_half": 11.3,
+          "trend_direction": "rising"
+        },
+        {
+          "geo": "US",
+          "keyword": "kids activity book",
+          "latest_value": 21,
+          "avg_first_half": 4.7,
+          "avg_second_half": 18.1,
+          "trend_direction": "rising"
+        },
+        {
+          "geo": "US",
+          "keyword": "kids coloring book",
+          "latest_value": 73,
+          "avg_first_half": 27.0,
+          "avg_second_half": 50.3,
+          "trend_direction": "rising"
+        },
+        {
+          "geo": "US",
+          "keyword": "kids coloring book",
+          "rising_related_queries": [
+            {
+              "query": "mario coloring book",
+              "value": 56900
+            },
+            {
+              "query": "kpop demon hunters coloring book",
+              "value": 39650
+            },
+            {
+              "query": "christmas coloring book",
+              "value": 300
+            },
+            {
+              "query": "halloween coloring book",
+              "value": 140
+            },
+            {
+              "query": "markers",
+              "value": 70
+            }
+          ]
+        },
         {
           "geo": "AU",
           "keyword": "kids cartoon AI",
           "latest_value": 0,
           "avg_first_half": 0.0,
-          "avg_second_half": 0.0,
-          "trend_direction": "flat"
+          "avg_second_half": 1.2,
+          "trend_direction": "rising"
         },
         {
           "geo": "AU",
           "keyword": "100000 whys kids",
           "latest_value": 0,
-          "avg_first_half": 0.0,
-          "avg_second_half": 0.0,
-          "trend_direction": "flat"
+          "avg_first_half": 2.2,
+          "avg_second_half": 0.1,
+          "trend_direction": "falling"
         },
         {
           "geo": "AU",
           "keyword": "street smart kids",
           "latest_value": 0,
-          "avg_first_half": 0.0,
-          "avg_second_half": 5.6,
-          "trend_direction": "rising"
+          "avg_first_half": 1.4,
+          "avg_second_half": 0.6,
+          "trend_direction": "falling"
         },
         {
           "geo": "AU",
           "keyword": "kids education video",
           "latest_value": 0,
-          "avg_first_half": 0.0,
+          "avg_first_half": 1.8,
           "avg_second_half": 0.0,
-          "trend_direction": "flat"
+          "trend_direction": "falling"
         },
         {
           "geo": "AU",
@@ -45,49 +145,42 @@
           "avg_first_half": 0.0,
           "avg_second_half": 0.0,
           "trend_direction": "flat"
-        }
-      ],
-      "partial_errors": [
-        {
-          "geo": "US",
-          "batch": [
-            "kids cartoon AI",
-            "100000 whys kids",
-            "street smart kids",
-            "kids education video",
-            "toddler learning video"
-          ],
-          "error": "The request failed: Google returned a response with code 429"
-        },
-        {
-          "geo": "US",
-          "batch": [
-            "bedtime story kids",
-            "kids activity book",
-            "kids coloring book"
-          ],
-          "error": "The request failed: Google returned a response with code 429"
         },
         {
           "geo": "AU",
-          "batch": [
-            "bedtime story kids",
-            "kids activity book",
-            "kids coloring book"
-          ],
-          "error": "The request failed: Google returned a response with code 429"
+          "keyword": "bedtime story kids",
+          "latest_value": 0,
+          "avg_first_half": 0.0,
+          "avg_second_half": 8.3,
+          "trend_direction": "rising"
+        },
+        {
+          "geo": "AU",
+          "keyword": "kids activity book",
+          "latest_value": 84,
+          "avg_first_half": 0.0,
+          "avg_second_half": 24.6,
+          "trend_direction": "rising"
+        },
+        {
+          "geo": "AU",
+          "keyword": "kids coloring book",
+          "latest_value": 0,
+          "avg_first_half": 0.0,
+          "avg_second_half": 2.3,
+          "trend_direction": "rising"
         }
       ]
     },
     "tiktok_creative_center": {
       "source": "tiktok_creative_center",
-      "fetched_at": "2026-12-04T14:11:59.252451+00:00",
+      "fetched_at": "2026-12-05T15:00:28.524142+00:00",
       "status": "ok",
       "data": []
     },
     "pinterest_trends": {
       "source": "pinterest_trends",
-      "fetched_at": "2026-12-04T14:11:59.889189+00:00",
+      "fetched_at": "2026-12-05T15:00:29.427691+00:00",
       "status": "error",
       "data": [],
       "partial_errors": [
@@ -121,7 +214,7 @@
     },
     "amazon_movers_shakers": {
       "source": "amazon_movers_shakers",
-      "fetched_at": "2026-12-04T14:12:00.223777+00:00",
+      "fetched_at": "2026-12-05T15:00:30.143805+00:00",
       "status": "error",
       "data": [],
       "partial_errors": [
