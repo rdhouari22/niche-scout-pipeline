@@ -1,17 +1,17 @@
 {
-  "run_at": "2026-12-15T00:09:02.819681+00:00",
+  "run_at": "2026-12-16T01:48:23.050339+00:00",
   "sources": {
     "google_trends": {
       "source": "google_trends",
-      "fetched_at": "2026-12-15T00:09:02.819704+00:00",
+      "fetched_at": "2026-12-16T01:48:23.050378+00:00",
       "status": "ok",
       "data": [
         {
           "geo": "US",
           "keyword": "kids cartoon AI",
           "latest_value": 0,
-          "avg_first_half": 0.0,
-          "avg_second_half": 4.6,
+          "avg_first_half": 2.1,
+          "avg_second_half": 2.4,
           "trend_direction": "rising"
         },
         {
@@ -19,7 +19,7 @@
           "keyword": "100000 whys kids",
           "latest_value": 0,
           "avg_first_half": 0.0,
-          "avg_second_half": 2.2,
+          "avg_second_half": 1.6,
           "trend_direction": "rising"
         },
         {
@@ -27,71 +27,117 @@
           "keyword": "street smart kids",
           "latest_value": 0,
           "avg_first_half": 0.0,
-          "avg_second_half": 8.9,
+          "avg_second_half": 8.3,
           "trend_direction": "rising"
         },
         {
           "geo": "US",
           "keyword": "kids education video",
           "latest_value": 0,
-          "avg_first_half": 1.8,
-          "avg_second_half": 4.2,
+          "avg_first_half": 0.0,
+          "avg_second_half": 2.1,
           "trend_direction": "rising"
         },
         {
           "geo": "US",
           "keyword": "toddler learning video",
           "latest_value": 0,
-          "avg_first_half": 0.0,
-          "avg_second_half": 2.5,
-          "trend_direction": "rising"
+          "avg_first_half": 2.2,
+          "avg_second_half": 0.3,
+          "trend_direction": "falling"
+        },
+        {
+          "geo": "US",
+          "keyword": "street smart kids",
+          "rising_related_queries": [
+            {
+              "query": "street smart kids book pdf",
+              "value": 103400
+            },
+            {
+              "query": "street smart kids book",
+              "value": 50
+            }
+          ]
         },
         {
           "geo": "US",
           "keyword": "bedtime story kids",
           "latest_value": 0,
-          "avg_first_half": 5.1,
-          "avg_second_half": 12.5,
+          "avg_first_half": 2.8,
+          "avg_second_half": 7.7,
           "trend_direction": "rising"
         },
         {
           "geo": "US",
           "keyword": "kids activity book",
           "latest_value": 0,
-          "avg_first_half": 3.4,
-          "avg_second_half": 11.3,
+          "avg_first_half": 4.4,
+          "avg_second_half": 10.2,
           "trend_direction": "rising"
         },
         {
           "geo": "US",
           "keyword": "kids coloring book",
-          "latest_value": 0,
-          "avg_first_half": 29.4,
-          "avg_second_half": 50.3,
+          "latest_value": 52,
+          "avg_first_half": 20.4,
+          "avg_second_half": 42.4,
           "trend_direction": "rising"
+        },
+        {
+          "geo": "US",
+          "keyword": "kids activity book",
+          "rising_related_queries": [
+            {
+              "query": "winter activity book for kids",
+              "value": 45550
+            }
+          ]
+        },
+        {
+          "geo": "US",
+          "keyword": "kids coloring book",
+          "rising_related_queries": [
+            {
+              "query": "coloring book advent calendar",
+              "value": 47300
+            },
+            {
+              "query": "christmas coloring book",
+              "value": 400
+            },
+            {
+              "query": "halloween coloring book",
+              "value": 180
+            },
+            {
+              "query": "color books for kids",
+              "value": 170
+            }
+          ]
         },
         {
           "geo": "AU",
           "keyword": "kids cartoon AI",
-          "latest_value": 0,
-          "avg_first_half": 1.5,
-          "avg_second_half": 0.1,
-          "trend_direction": "falling"
+          "latest_value": 54,
+          "avg_first_half": 0.0,
+          "avg_second_half": 1.2,
+          "trend_direction": "rising"
         },
         {
           "geo": "AU",
           "keyword": "100000 whys kids",
           "latest_value": 0,
-          "avg_first_half": 0.0,
+          "avg_first_half": 2.1,
           "avg_second_half": 0.0,
-          "trend_direction": "flat"
+          "trend_direction": "falling"
         },
         {
           "geo": "AU",
           "keyword": "street smart kids",
           "latest_value": 0,
           "avg_first_half": 0.0,
-          "avg_second_half": 0.9,
+          "avg_second_half": 1.7,
           "trend_direction": "rising"
         },
         {
@@ -107,44 +153,54 @@
           "keyword": "toddler learning video",
           "latest_value": 0,
           "avg_first_half": 0.0,
-          "avg_second_half": 1.4,
-          "trend_direction": "rising"
+          "avg_second_half": 0.0,
+          "trend_direction": "flat"
         },
         {
           "geo": "AU",
           "keyword": "bedtime story kids",
           "latest_value": 0,
-          "avg_first_half": 1.9,
-          "avg_second_half": 2.4,
-          "trend_direction": "rising"
+          "avg_first_half": 2.2,
+          "avg_second_half": 1.7,
+          "trend_direction": "falling"
         },
         {
           "geo": "AU",
           "keyword": "kids activity book",
           "latest_value": 0,
-          "avg_first_half": 4.1,
-          "avg_second_half": 4.4,
-          "trend_direction": "flat"
+          "avg_first_half": 0.0,
+          "avg_second_half": 4.0,
+          "trend_direction": "rising"
         },
         {
           "geo": "AU",
           "keyword": "kids coloring book",
           "latest_value": 0,
           "avg_first_half": 0.0,
-          "avg_second_half": 0.6,
+          "avg_second_half": 0.2,
           "trend_direction": "rising"
+        },
+        {
+          "geo": "AU",
+          "keyword": "bedtime story kids",
+          "rising_related_queries": [
+            {
+              "query": "short bedtime stories for kids",
+              "value": 19450
+            }
+          ]
         }
       ]
     },
     "tiktok_creative_center": {
       "source": "tiktok_creative_center",
-      "fetched_at": "2026-12-15T00:09:30.676760+00:00",
+      "fetched_at": "2026-12-16T01:48:42.114307+00:00",
       "status": "ok",
       "data": []
     },
     "pinterest_trends": {
       "source": "pinterest_trends",
-      "fetched_at": "2026-12-15T00:09:31.309719+00:00",
+      "fetched_at": "2026-12-16T01:48:42.763823+00:00",
       "status": "error",
       "data": [],
       "partial_errors": [
@@ -178,7 +234,7 @@
     },
     "amazon_movers_shakers": {
       "source": "amazon_movers_shakers",
-      "fetched_at": "2026-12-15T00:09:32.319540+00:00",
+      "fetched_at": "2026-12-16T01:48:44.042392+00:00",
       "status": "error",
       "data": [],
       "partial_errors": [
@@ -186,7 +242,7 @@
           "category": "childrens_books",
           "http_status": 200,
           "note": "page loaded but no items matched known selectors \u2014 Amazon likely changed markup or served a block/captcha page",
-          "body_snippet": "<!doctype html><html lang=\"en-us\" class=\"a-no-js\" data-19ax5a9jf=\"dingo\"><!-- sp:feature:head-start -->\n<head><script>var aPageStart = (new Date()).getTime();</script><meta charset=\"utf-8\"/>\n<!-- sp:end-feature:head-start -->\n<!-- sp:feature:csm:head-open-part1 -->\n\n<script type='text/javascript'>var ue_t0=ue_t0||+new Date();</script>\n<!-- sp:end-feature:csm:head-open-part1 -->\n<!-- sp:feature:cs-optimization -->\n<meta http-equiv='x-dns-prefetch-control' content='on'>\n<link rel=\"preconnect\" href"
+          "body_snippet": "<!DOCTYPE html>\n<!--[if lt IE 7]> <html lang=\"en-us\" class=\"a-no-js a-lt-ie9 a-lt-ie8 a-lt-ie7\"> <![endif]-->\n<!--[if IE 7]>    <html lang=\"en-us\" class=\"a-no-js a-lt-ie9 a-lt-ie8\"> <![endif]-->\n<!--[if IE 8]>    <html lang=\"en-us\" class=\"a-no-js a-lt-ie9\"> <![endif]-->\n<!--[if gt IE 8]><!-->\n<html class=\"a-no-js\" lang=\"en-us\"><!--<![endif]--><head>\n<meta http-equiv=\"content-type\" content=\"text/html; charset=UTF-8\">\n<meta charset=\"utf-8\">\n<meta http-equiv=\"X-UA-Compatible\" content=\"IE=edge,chrom"
         },
         {
           "category": "childrens_activity_books",
