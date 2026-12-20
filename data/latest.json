@@ -1,17 +1,17 @@
 {
-  "run_at": "2026-12-19T11:20:45.590539+00:00",
+  "run_at": "2026-12-20T11:28:27.336371+00:00",
   "sources": {
     "google_trends": {
       "source": "google_trends",
-      "fetched_at": "2026-12-19T11:20:45.590582+00:00",
+      "fetched_at": "2026-12-20T11:28:27.336409+00:00",
       "status": "ok",
       "data": [
         {
           "geo": "US",
           "keyword": "kids cartoon AI",
-          "latest_value": 23,
+          "latest_value": 18,
           "avg_first_half": 0.0,
-          "avg_second_half": 3.1,
+          "avg_second_half": 3.5,
           "trend_direction": "rising"
         },
         {
@@ -19,15 +19,15 @@
           "keyword": "100000 whys kids",
           "latest_value": 0,
           "avg_first_half": 0.0,
-          "avg_second_half": 2.1,
+          "avg_second_half": 2.3,
           "trend_direction": "rising"
         },
         {
           "geo": "US",
           "keyword": "street smart kids",
-          "latest_value": 26,
+          "latest_value": 20,
           "avg_first_half": 0.0,
-          "avg_second_half": 11.9,
+          "avg_second_half": 10.6,
           "trend_direction": "rising"
         },
         {
@@ -35,7 +35,7 @@
           "keyword": "kids education video",
           "latest_value": 0,
           "avg_first_half": 0.0,
-          "avg_second_half": 2.9,
+          "avg_second_half": 4.8,
           "trend_direction": "rising"
         },
         {
@@ -48,46 +48,40 @@
         },
         {
           "geo": "US",
-          "keyword": "100000 whys kids",
-          "rising_related_queries": [
-            {
-              "query": "100000 whys book kids",
-              "value": 6694900
-            }
-          ]
-        },
-        {
-          "geo": "US",
           "keyword": "street smart kids",
           "rising_related_queries": [
             {
               "query": "street smart kids book pdf",
-              "value": 97100
+              "value": 112750
+            },
+            {
+              "query": "street smart kids book by johnny",
+              "value": 36800
             }
           ]
         },
         {
           "geo": "US",
           "keyword": "bedtime story kids",
-          "latest_value": 47,
-          "avg_first_half": 3.3,
-          "avg_second_half": 13.9,
+          "latest_value": 42,
+          "avg_first_half": 4.0,
+          "avg_second_half": 12.5,
           "trend_direction": "rising"
         },
         {
           "geo": "US",
           "keyword": "kids activity book",
-          "latest_value": 22,
-          "avg_first_half": 1.2,
-          "avg_second_half": 13.7,
+          "latest_value": 17,
+          "avg_first_half": 7.5,
+          "avg_second_half": 14.3,
           "trend_direction": "rising"
         },
         {
           "geo": "US",
           "keyword": "kids coloring book",
-          "latest_value": 54,
-          "avg_first_half": 22.0,
-          "avg_second_half": 53.1,
+          "latest_value": 59,
+          "avg_first_half": 17.1,
+          "avg_second_half": 52.8,
           "trend_direction": "rising"
         },
         {
@@ -96,11 +90,25 @@
           "rising_related_queries": [
             {
               "query": "winter activity book for kids",
-              "value": 157300
+              "value": 133650
             },
             {
               "query": "activity books for kids",
-              "value": 90
+              "value": 60
+            }
+          ]
+        },
+        {
+          "geo": "US",
+          "keyword": "kids coloring book",
+          "rising_related_queries": [
+            {
+              "query": "reverse coloring book",
+              "value": 7500
+            },
+            {
+              "query": "christmas coloring book",
+              "value": 250
             }
           ]
         },
@@ -125,7 +133,7 @@
           "keyword": "street smart kids",
           "latest_value": 0,
           "avg_first_half": 0.0,
-          "avg_second_half": 18.0,
+          "avg_second_half": 17.7,
           "trend_direction": "rising"
         },
         {
@@ -147,17 +155,17 @@
         {
           "geo": "AU",
           "keyword": "bedtime story kids",
-          "latest_value": 47,
+          "latest_value": 0,
           "avg_first_half": 0.0,
-          "avg_second_half": 10.6,
+          "avg_second_half": 11.1,
           "trend_direction": "rising"
         },
         {
           "geo": "AU",
           "keyword": "kids activity book",
-          "latest_value": 89,
+          "latest_value": 0,
           "avg_first_half": 0.0,
-          "avg_second_half": 24.7,
+          "avg_second_half": 21.3,
           "trend_direction": "rising"
         },
         {
@@ -165,20 +173,30 @@
           "keyword": "kids coloring book",
           "latest_value": 0,
           "avg_first_half": 0.0,
-          "avg_second_half": 4.0,
+          "avg_second_half": 1.9,
           "trend_direction": "rising"
+        },
+        {
+          "geo": "AU",
+          "keyword": "kids coloring book",
+          "rising_related_queries": [
+            {
+              "query": "coloring book for kids",
+              "value": 120
+            }
+          ]
         }
       ]
     },
     "tiktok_creative_center": {
       "source": "tiktok_creative_center",
-      "fetched_at": "2026-12-19T11:21:00.849321+00:00",
+      "fetched_at": "2026-12-20T11:28:42.702924+00:00",
       "status": "ok",
       "data": []
     },
     "pinterest_trends": {
       "source": "pinterest_trends",
-      "fetched_at": "2026-12-19T11:21:01.407188+00:00",
+      "fetched_at": "2026-12-20T11:28:43.397610+00:00",
       "status": "error",
       "data": [],
       "partial_errors": [
@@ -212,7 +230,7 @@
     },
     "amazon_movers_shakers": {
       "source": "amazon_movers_shakers",
-      "fetched_at": "2026-12-19T11:21:02.195923+00:00",
+      "fetched_at": "2026-12-20T11:28:43.908454+00:00",
       "status": "error",
       "data": [],
       "partial_errors": [
@@ -220,13 +238,13 @@
           "category": "childrens_books",
           "http_status": 200,
           "note": "page loaded but no items matched known selectors \u2014 Amazon likely changed markup or served a block/captcha page",
-          "body_snippet": "<!DOCTYPE html>\n<!--[if lt IE 7]> <html lang=\"en-us\" class=\"a-no-js a-lt-ie9 a-lt-ie8 a-lt-ie7\"> <![endif]-->\n<!--[if IE 7]>    <html lang=\"en-us\" class=\"a-no-js a-lt-ie9 a-lt-ie8\"> <![endif]-->\n<!--[if IE 8]>    <html lang=\"en-us\" class=\"a-no-js a-lt-ie9\"> <![endif]-->\n<!--[if gt IE 8]><!-->\n<html class=\"a-no-js\" lang=\"en-us\"><!--<![endif]--><head>\n<meta http-equiv=\"content-type\" content=\"text/html; charset=UTF-8\">\n<meta charset=\"utf-8\">\n<meta http-equiv=\"X-UA-Compatible\" content=\"IE=edge,chrom"
+          "body_snippet": "<!doctype html><html lang=\"en-us\" class=\"a-no-js\" data-19ax5a9jf=\"dingo\"><!-- sp:feature:head-start -->\n<head><script>var aPageStart = (new Date()).getTime();</script><meta charset=\"utf-8\"/>\n<!-- sp:end-feature:head-start -->\n<!-- sp:feature:csm:head-open-part1 -->\n\n<script type='text/javascript'>var ue_t0=ue_t0||+new Date();</script>\n<!-- sp:end-feature:csm:head-open-part1 -->\n<!-- sp:feature:cs-optimization -->\n<meta http-equiv='x-dns-prefetch-control' content='on'>\n<link rel=\"preconnect\" href"
         },
         {
           "category": "childrens_activity_books",
           "http_status": 200,
           "note": "page loaded but no items matched known selectors \u2014 Amazon likely changed markup or served a block/captcha page",
-          "body_snippet": "<!DOCTYPE html>\n<!--[if lt IE 7]> <html lang=\"en-us\" class=\"a-no-js a-lt-ie9 a-lt-ie8 a-lt-ie7\"> <![endif]-->\n<!--[if IE 7]>    <html lang=\"en-us\" class=\"a-no-js a-lt-ie9 a-lt-ie8\"> <![endif]-->\n<!--[if IE 8]>    <html lang=\"en-us\" class=\"a-no-js a-lt-ie9\"> <![endif]-->\n<!--[if gt IE 8]><!-->\n<html class=\"a-no-js\" lang=\"en-us\"><!--<![endif]--><head>\n<meta http-equiv=\"content-type\" content=\"text/html; charset=UTF-8\">\n<meta charset=\"utf-8\">\n<meta http-equiv=\"X-UA-Compatible\" content=\"IE=edge,chrom"
+          "body_snippet": "<!doctype html><html lang=\"en-us\" class=\"a-no-js\" data-19ax5a9jf=\"dingo\"><!-- sp:feature:head-start -->\n<head><script>var aPageStart = (new Date()).getTime();</script><meta charset=\"utf-8\"/>\n<!-- sp:end-feature:head-start -->\n<!-- sp:feature:csm:head-open-part1 -->\n\n<script type='text/javascript'>var ue_t0=ue_t0||+new Date();</script>\n<!-- sp:end-feature:csm:head-open-part1 -->\n<!-- sp:feature:cs-optimization -->\n<meta http-equiv='x-dns-prefetch-control' content='on'>\n<link rel=\"preconnect\" href"
         }
       ],
       "error": "Amazon scrape returned nothing usable for any category. Amazon actively blocks scraping from datacenter IPs (which GitHub Actions runners are) \u2014 this is the most likely source to fail here. If it consistently fails, drop it from the automated pipeline and have Nova check Movers & Shakers live via Claude in Chrome instead when asked, rather than fighting Amazon's bot detection for free."
