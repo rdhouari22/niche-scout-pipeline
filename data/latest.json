@@ -1,9 +1,9 @@
 {
-  "run_at": "2026-12-22T13:19:08.762807+00:00",
+  "run_at": "2026-12-23T12:57:36.852122+00:00",
   "sources": {
     "google_trends": {
       "source": "google_trends",
-      "fetched_at": "2026-12-22T13:19:08.762834+00:00",
+      "fetched_at": "2026-12-23T12:57:36.852165+00:00",
       "status": "ok",
       "data": [
         {
@@ -11,7 +11,7 @@
           "keyword": "kids cartoon AI",
           "latest_value": 0,
           "avg_first_half": 0.0,
-          "avg_second_half": 1.8,
+          "avg_second_half": 2.2,
           "trend_direction": "rising"
         },
         {
@@ -19,15 +19,15 @@
           "keyword": "100000 whys kids",
           "latest_value": 0,
           "avg_first_half": 0.0,
-          "avg_second_half": 1.3,
+          "avg_second_half": 1.1,
           "trend_direction": "rising"
         },
         {
           "geo": "US",
           "keyword": "street smart kids",
-          "latest_value": 13,
+          "latest_value": 0,
           "avg_first_half": 0.0,
-          "avg_second_half": 7.5,
+          "avg_second_half": 9.4,
           "trend_direction": "rising"
         },
         {
@@ -35,7 +35,7 @@
           "keyword": "kids education video",
           "latest_value": 0,
           "avg_first_half": 0.0,
-          "avg_second_half": 1.4,
+          "avg_second_half": 1.7,
           "trend_direction": "rising"
         },
         {
@@ -43,18 +43,8 @@
           "keyword": "toddler learning video",
           "latest_value": 0,
           "avg_first_half": 0.0,
-          "avg_second_half": 0.2,
+          "avg_second_half": 0.3,
           "trend_direction": "rising"
-        },
-        {
-          "geo": "US",
-          "keyword": "100000 whys kids",
-          "rising_related_queries": [
-            {
-              "query": "100000 whys book kids",
-              "value": 120
-            }
-          ]
         },
         {
           "geo": "US",
@@ -62,37 +52,43 @@
           "rising_related_queries": [
             {
               "query": "street smart kids book pdf",
-              "value": 68150
-            },
-            {
-              "query": "street smart kids book by johnny",
-              "value": 40800
+              "value": 76000
             }
           ]
         },
         {
           "geo": "US",
           "keyword": "bedtime story kids",
-          "latest_value": 52,
-          "avg_first_half": 5.0,
-          "avg_second_half": 11.1,
+          "latest_value": 45,
+          "avg_first_half": 4.1,
+          "avg_second_half": 12.3,
           "trend_direction": "rising"
         },
         {
           "geo": "US",
           "keyword": "kids activity book",
-          "latest_value": 14,
-          "avg_first_half": 4.5,
-          "avg_second_half": 10.7,
+          "latest_value": 13,
+          "avg_first_half": 2.7,
+          "avg_second_half": 13.9,
           "trend_direction": "rising"
         },
         {
           "geo": "US",
           "keyword": "kids coloring book",
           "latest_value": 46,
-          "avg_first_half": 25.4,
-          "avg_second_half": 52.7,
+          "avg_first_half": 30.2,
+          "avg_second_half": 56.0,
           "trend_direction": "rising"
+        },
+        {
+          "geo": "US",
+          "keyword": "bedtime story kids",
+          "rising_related_queries": [
+            {
+              "query": "christmas bedtime story",
+              "value": 900
+            }
+          ]
         },
         {
           "geo": "US",
@@ -100,7 +96,11 @@
           "rising_related_queries": [
             {
               "query": "winter activity book for kids",
-              "value": 123300
+              "value": 196300
+            },
+            {
+              "query": "kids activity books",
+              "value": 70
             }
           ]
         },
@@ -110,19 +110,7 @@
           "rising_related_queries": [
             {
               "query": "christmas coloring books for kids",
-              "value": 183150
-            },
-            {
-              "query": "barbie coloring book",
-              "value": 63450
-            },
-            {
-              "query": "adult coloring books",
-              "value": 11200
-            },
-            {
-              "query": "star wars coloring book",
-              "value": 11000
+              "value": 79600
             },
             {
               "query": "christmas coloring book",
@@ -151,7 +139,7 @@
           "keyword": "street smart kids",
           "latest_value": 0,
           "avg_first_half": 0.0,
-          "avg_second_half": 16.0,
+          "avg_second_half": 9.6,
           "trend_direction": "rising"
         },
         {
@@ -172,18 +160,28 @@
         },
         {
           "geo": "AU",
+          "keyword": "street smart kids",
+          "rising_related_queries": [
+            {
+              "query": "street smart kids book",
+              "value": 200
+            }
+          ]
+        },
+        {
+          "geo": "AU",
           "keyword": "bedtime story kids",
-          "latest_value": 44,
+          "latest_value": 59,
           "avg_first_half": 0.0,
-          "avg_second_half": 10.0,
+          "avg_second_half": 12.9,
           "trend_direction": "rising"
         },
         {
           "geo": "AU",
           "keyword": "kids activity book",
-          "latest_value": 55,
+          "latest_value": 60,
           "avg_first_half": 0.0,
-          "avg_second_half": 21.8,
+          "avg_second_half": 22.6,
           "trend_direction": "rising"
         },
         {
@@ -191,20 +189,20 @@
           "keyword": "kids coloring book",
           "latest_value": 0,
           "avg_first_half": 0.0,
-          "avg_second_half": 4.2,
+          "avg_second_half": 1.3,
           "trend_direction": "rising"
         }
       ]
     },
     "tiktok_creative_center": {
       "source": "tiktok_creative_center",
-      "fetched_at": "2026-12-22T13:19:26.744209+00:00",
+      "fetched_at": "2026-12-23T12:57:55.775106+00:00",
       "status": "ok",
       "data": []
     },
     "pinterest_trends": {
       "source": "pinterest_trends",
-      "fetched_at": "2026-12-22T13:19:27.404030+00:00",
+      "fetched_at": "2026-12-23T12:57:56.640784+00:00",
       "status": "error",
       "data": [],
       "partial_errors": [
@@ -238,7 +236,7 @@
     },
     "amazon_movers_shakers": {
       "source": "amazon_movers_shakers",
-      "fetched_at": "2026-12-22T13:19:28.552971+00:00",
+      "fetched_at": "2026-12-23T12:57:57.461452+00:00",
       "status": "error",
       "data": [],
       "partial_errors": [
