@@ -1,9 +1,9 @@
 {
-  "run_at": "2026-12-23T12:57:36.852122+00:00",
+  "run_at": "2026-12-24T13:03:10.133102+00:00",
   "sources": {
     "google_trends": {
       "source": "google_trends",
-      "fetched_at": "2026-12-23T12:57:36.852165+00:00",
+      "fetched_at": "2026-12-24T13:03:10.133144+00:00",
       "status": "ok",
       "data": [
         {
@@ -11,7 +11,7 @@
           "keyword": "kids cartoon AI",
           "latest_value": 0,
           "avg_first_half": 0.0,
-          "avg_second_half": 2.2,
+          "avg_second_half": 2.5,
           "trend_direction": "rising"
         },
         {
@@ -19,15 +19,15 @@
           "keyword": "100000 whys kids",
           "latest_value": 0,
           "avg_first_half": 0.0,
-          "avg_second_half": 1.1,
+          "avg_second_half": 1.2,
           "trend_direction": "rising"
         },
         {
           "geo": "US",
           "keyword": "street smart kids",
-          "latest_value": 0,
+          "latest_value": 34,
           "avg_first_half": 0.0,
-          "avg_second_half": 9.4,
+          "avg_second_half": 8.8,
           "trend_direction": "rising"
         },
         {
@@ -41,9 +41,9 @@
         {
           "geo": "US",
           "keyword": "toddler learning video",
-          "latest_value": 0,
+          "latest_value": 15,
           "avg_first_half": 0.0,
-          "avg_second_half": 0.3,
+          "avg_second_half": 0.6,
           "trend_direction": "rising"
         },
         {
@@ -52,32 +52,32 @@
           "rising_related_queries": [
             {
               "query": "street smart kids book pdf",
-              "value": 76000
+              "value": 63050
             }
           ]
         },
         {
           "geo": "US",
           "keyword": "bedtime story kids",
-          "latest_value": 45,
-          "avg_first_half": 4.1,
-          "avg_second_half": 12.3,
+          "latest_value": 62,
+          "avg_first_half": 0.0,
+          "avg_second_half": 15.4,
           "trend_direction": "rising"
         },
         {
           "geo": "US",
           "keyword": "kids activity book",
-          "latest_value": 13,
-          "avg_first_half": 2.7,
-          "avg_second_half": 13.9,
+          "latest_value": 16,
+          "avg_first_half": 5.4,
+          "avg_second_half": 13.5,
           "trend_direction": "rising"
         },
         {
           "geo": "US",
           "keyword": "kids coloring book",
-          "latest_value": 46,
-          "avg_first_half": 30.2,
-          "avg_second_half": 56.0,
+          "latest_value": 53,
+          "avg_first_half": 25.0,
+          "avg_second_half": 50.1,
           "trend_direction": "rising"
         },
         {
@@ -86,7 +86,7 @@
           "rising_related_queries": [
             {
               "query": "christmas bedtime story",
-              "value": 900
+              "value": 150
             }
           ]
         },
@@ -95,12 +95,8 @@
           "keyword": "kids activity book",
           "rising_related_queries": [
             {
-              "query": "winter activity book for kids",
-              "value": 196300
-            },
-            {
-              "query": "kids activity books",
-              "value": 70
+              "query": "activity books for kids",
+              "value": 100
             }
           ]
         },
@@ -109,12 +105,8 @@
           "keyword": "kids coloring book",
           "rising_related_queries": [
             {
-              "query": "christmas coloring books for kids",
-              "value": 79600
-            },
-            {
-              "query": "christmas coloring book",
-              "value": 450
+              "query": "markers",
+              "value": 40
             }
           ]
         },
@@ -139,7 +131,7 @@
           "keyword": "street smart kids",
           "latest_value": 0,
           "avg_first_half": 0.0,
-          "avg_second_half": 9.6,
+          "avg_second_half": 12.2,
           "trend_direction": "rising"
         },
         {
@@ -160,28 +152,18 @@
         },
         {
           "geo": "AU",
-          "keyword": "street smart kids",
-          "rising_related_queries": [
-            {
-              "query": "street smart kids book",
-              "value": 200
-            }
-          ]
-        },
-        {
-          "geo": "AU",
           "keyword": "bedtime story kids",
-          "latest_value": 59,
+          "latest_value": 55,
           "avg_first_half": 0.0,
-          "avg_second_half": 12.9,
+          "avg_second_half": 11.7,
           "trend_direction": "rising"
         },
         {
           "geo": "AU",
           "keyword": "kids activity book",
-          "latest_value": 60,
+          "latest_value": 0,
           "avg_first_half": 0.0,
-          "avg_second_half": 22.6,
+          "avg_second_half": 21.0,
           "trend_direction": "rising"
         },
         {
@@ -189,20 +171,30 @@
           "keyword": "kids coloring book",
           "latest_value": 0,
           "avg_first_half": 0.0,
-          "avg_second_half": 1.3,
+          "avg_second_half": 0.8,
           "trend_direction": "rising"
+        },
+        {
+          "geo": "AU",
+          "keyword": "kids coloring book",
+          "rising_related_queries": [
+            {
+              "query": "coloring book for kids",
+              "value": 60
+            }
+          ]
         }
       ]
     },
     "tiktok_creative_center": {
       "source": "tiktok_creative_center",
-      "fetched_at": "2026-12-23T12:57:55.775106+00:00",
+      "fetched_at": "2026-12-24T13:03:28.464948+00:00",
       "status": "ok",
       "data": []
     },
     "pinterest_trends": {
       "source": "pinterest_trends",
-      "fetched_at": "2026-12-23T12:57:56.640784+00:00",
+      "fetched_at": "2026-12-24T13:03:29.679057+00:00",
       "status": "error",
       "data": [],
       "partial_errors": [
@@ -236,7 +228,7 @@
     },
     "amazon_movers_shakers": {
       "source": "amazon_movers_shakers",
-      "fetched_at": "2026-12-23T12:57:57.461452+00:00",
+      "fetched_at": "2026-12-24T13:03:30.589336+00:00",
       "status": "error",
       "data": [],
       "partial_errors": [
