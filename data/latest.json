@@ -1,17 +1,17 @@
 {
-  "run_at": "2026-12-31T13:45:27.694929+00:00",
+  "run_at": "2027-01-01T14:19:44.815679+00:00",
   "sources": {
     "google_trends": {
       "source": "google_trends",
-      "fetched_at": "2026-12-31T13:45:27.694978+00:00",
+      "fetched_at": "2027-01-01T14:19:44.815725+00:00",
       "status": "ok",
       "data": [
         {
           "geo": "US",
           "keyword": "kids cartoon AI",
-          "latest_value": 16,
+          "latest_value": 0,
           "avg_first_half": 0.0,
-          "avg_second_half": 4.1,
+          "avg_second_half": 7.2,
           "trend_direction": "rising"
         },
         {
@@ -19,32 +19,32 @@
           "keyword": "100000 whys kids",
           "latest_value": 0,
           "avg_first_half": 0.0,
-          "avg_second_half": 0.5,
+          "avg_second_half": 1.6,
           "trend_direction": "rising"
         },
         {
           "geo": "US",
           "keyword": "street smart kids",
-          "latest_value": 12,
+          "latest_value": 50,
           "avg_first_half": 0.0,
-          "avg_second_half": 8.5,
+          "avg_second_half": 17.6,
           "trend_direction": "rising"
         },
         {
           "geo": "US",
           "keyword": "kids education video",
           "latest_value": 0,
-          "avg_first_half": 2.2,
-          "avg_second_half": 1.1,
-          "trend_direction": "falling"
+          "avg_first_half": 0.0,
+          "avg_second_half": 1.6,
+          "trend_direction": "rising"
         },
         {
           "geo": "US",
           "keyword": "toddler learning video",
           "latest_value": 0,
           "avg_first_half": 0.0,
-          "avg_second_half": 0.0,
-          "trend_direction": "flat"
+          "avg_second_half": 0.8,
+          "trend_direction": "rising"
         },
         {
           "geo": "US",
@@ -52,36 +52,32 @@
           "rising_related_queries": [
             {
               "query": "street smart kids book pdf",
-              "value": 49250
-            },
-            {
-              "query": "street smart kids book",
-              "value": 130
+              "value": 46000
             }
           ]
         },
         {
           "geo": "US",
           "keyword": "bedtime story kids",
-          "latest_value": 41,
-          "avg_first_half": 3.8,
-          "avg_second_half": 11.0,
-          "trend_direction": "rising"
-        },
-        {
-          "geo": "US",
-          "keyword": "kids activity book",
-          "latest_value": 14,
-          "avg_first_half": 2.7,
+          "latest_value": 47,
+          "avg_first_half": 5.8,
           "avg_second_half": 9.5,
           "trend_direction": "rising"
         },
         {
           "geo": "US",
+          "keyword": "kids activity book",
+          "latest_value": 11,
+          "avg_first_half": 4.7,
+          "avg_second_half": 10.6,
+          "trend_direction": "rising"
+        },
+        {
+          "geo": "US",
           "keyword": "kids coloring book",
-          "latest_value": 34,
-          "avg_first_half": 26.7,
-          "avg_second_half": 47.4,
+          "latest_value": 26,
+          "avg_first_half": 32.8,
+          "avg_second_half": 61.3,
           "trend_direction": "rising"
         },
         {
@@ -105,7 +101,7 @@
           "keyword": "street smart kids",
           "latest_value": 0,
           "avg_first_half": 0.0,
-          "avg_second_half": 5.4,
+          "avg_second_half": 4.9,
           "trend_direction": "rising"
         },
         {
@@ -127,9 +123,9 @@
         {
           "geo": "AU",
           "keyword": "bedtime story kids",
-          "latest_value": 8,
+          "latest_value": 0,
           "avg_first_half": 0.0,
-          "avg_second_half": 1.8,
+          "avg_second_half": 12.2,
           "trend_direction": "rising"
         },
         {
@@ -137,7 +133,7 @@
           "keyword": "kids activity book",
           "latest_value": 0,
           "avg_first_half": 0.0,
-          "avg_second_half": 4.4,
+          "avg_second_half": 13.1,
           "trend_direction": "rising"
         },
         {
@@ -145,30 +141,20 @@
           "keyword": "kids coloring book",
           "latest_value": 0,
           "avg_first_half": 0.0,
-          "avg_second_half": 0.1,
+          "avg_second_half": 2.7,
           "trend_direction": "rising"
-        },
-        {
-          "geo": "AU",
-          "keyword": "kids coloring book",
-          "rising_related_queries": [
-            {
-              "query": "coloring book for kids",
-              "value": 90
-            }
-          ]
         }
       ]
     },
     "tiktok_creative_center": {
       "source": "tiktok_creative_center",
-      "fetched_at": "2026-12-31T13:45:54.655266+00:00",
+      "fetched_at": "2027-01-01T14:19:58.749111+00:00",
       "status": "ok",
       "data": []
     },
     "pinterest_trends": {
       "source": "pinterest_trends",
-      "fetched_at": "2026-12-31T13:45:56.652325+00:00",
+      "fetched_at": "2027-01-01T14:19:59.447183+00:00",
       "status": "error",
       "data": [],
       "partial_errors": [
@@ -202,7 +188,7 @@
     },
     "amazon_movers_shakers": {
       "source": "amazon_movers_shakers",
-      "fetched_at": "2026-12-31T13:45:57.544080+00:00",
+      "fetched_at": "2027-01-01T14:19:59.676698+00:00",
       "status": "error",
       "data": [],
       "partial_errors": [
